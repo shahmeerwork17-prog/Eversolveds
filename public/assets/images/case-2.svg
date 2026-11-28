@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#g)"/>
+  <circle cx="510" cy="68" r="120" fill="#818CF8" opacity="0.16"/>
+  <rect x="36" y="42" width="528" height="256" rx="20" fill="rgba(10,10,14,0.45)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="64" y="88" fill="#818CF8" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">REVENUE &amp; ROAS SCALING</text>
+  <polyline points="68,248 156,218 232,228 318,174 416,142 528,96" fill="none" stroke="#818CF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="528" cy="96" r="8" fill="#FFFFFF"/>
+  <rect x="64" y="258" width="120" height="12" rx="6" fill="rgba(255,255,255,0.22)"/>
+  <rect x="200" y="258" width="84" height="12" rx="6" fill="rgba(255,255,255,0.14)"/>
+</svg>

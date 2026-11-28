@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0F1021"/>
+  <rect x="48" y="48" width="704" height="354" rx="16" fill="#161830" stroke="#2D3158" stroke-width="1.5"/>
+  <line x1="96" y1="320" x2="704" y2="320" stroke="#2D3158" stroke-width="1.5"/>
+  <line x1="96" y1="240" x2="704" y2="240" stroke="#232645" stroke-dasharray="6 6" stroke-width="1"/>
+  <line x1="96" y1="160" x2="704" y2="160" stroke="#232645" stroke-dasharray="6 6" stroke-width="1"/>
+  <path d="M96 320 L196 286 L296 254 L396 212 L496 172 L596 134 L704 96 L704 320 Z" fill="#6D28D9" fill-opacity="0.22"/>
+  <polyline points="96,286 196,262 296,236 396,198 496,162 596,128 704,96" fill="none" stroke="#C084FC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="396" cy="198" r="7" fill="#FFFFFF" stroke="#6D28D9" stroke-width="3"/>
+  <circle cx="704" cy="96" r="8" fill="#C084FC"/>
+  <rect x="96" y="84" width="160" height="14" rx="4" fill="#A78BFA" fill-opacity="0.65"/>
+  <rect x="96" y="108" width="104" height="10" rx="4" fill="#9CA3AF" fill-opacity="0.35"/>
+</svg>

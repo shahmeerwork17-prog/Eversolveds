@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="50%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#7E22CE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7E22CE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="760" fill="url(#bg)"/>
+  <circle cx="320" cy="300" r="280" fill="url(#glow)"/>
+  <g opacity="0.14" stroke="#E9D5FF" stroke-width="1">
+    <path d="M0 120H640M0 240H640M0 360H640M0 480H640M0 600H640"/>
+    <path d="M128 0V760M256 0V760M384 0V760M512 0V760"/>
+  </g>
+  <!-- Stylized modern creative portrait silhouette with headphones & yellow tee -->
+  <ellipse cx="320" cy="740" rx="250" ry="180" fill="url(#shirt)"/>
+  <path d="M210 580 Q320 635 430 580 L470 760 L170 760 Z" fill="url(#shirt)"/>
+  <rect x="280" y="455" width="80" height="105" rx="35" fill="#D99B78"/>
+  <!-- Headphone arch -->
+  <path d="M195 315 C195 190 445 190 445 315" fill="none" stroke="#18181B" stroke-width="26" stroke-linecap="round"/>
+  <path d="M205 310 C205 205 435 205 435 310" fill="none" stroke="#3F3F46" stroke-width="8" stroke-linecap="round"/>
+  <!-- Head -->
+  <ellipse cx="320" cy="340" rx="108" ry="132" fill="#E3A988"/>
+  <!-- Hair -->
+  <path d="M212 315 C212 225 270 198 328 202 C395 206 432 248 428 318 C406 270 365 256 320 256 C272 256 235 274 212 315 Z" fill="#18181B"/>
+  <!-- Beard -->
+  <path d="M216 355 C218 430 264 480 320 480 C376 480 422 430 424 355 C404 395 375 412 320 412 C265 412 236 395 216 355 Z" fill="#18181B"/>
+  <!-- Eyes & smile -->
+  <circle cx="282" cy="332" r="8" fill="#18181B"/>
+  <circle cx="358" cy="332" r="8" fill="#18181B"/>
+  <path d="M286 392 Q320 416 354 392" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <!-- Headphone earcups -->
+  <rect x="176" y="295" width="44" height="96" rx="22" fill="#18181B"/>
+  <rect x="184" y="308" width="16" height="70" rx="8" fill="#A855F7"/>
+  <rect x="420" y="295" width="44" height="96" rx="22" fill="#18181B"/>
+  <rect x="440" y="308" width="16" height="70" rx="8" fill="#A855F7"/>
+  <!-- Floating AI nodes -->
+  <circle cx="96" cy="145" r="8" fill="#C084FC" opacity="0.8"/>
+  <circle cx="545" cy="190" r="10" fill="#F472B6" opacity="0.8"/>
+  <circle cx="110" cy="480" r="6" fill="#38BDF8" opacity="0.8"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111113"/>
+      <stop offset="60%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#7E22CE"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#cbg)"/>
+  <circle cx="300" cy="250" r="190" fill="#C084FC" opacity="0.14"/>
+  <!-- Executive suit silhouette -->
+  <path d="M120 720 C130 560 215 510 300 510 C385 510 470 560 480 720 Z" fill="#18181B"/>
+  <polygon points="300,510 250,620 300,660 350,620" fill="#FFFFFF"/>
+  <polygon points="300,530 286,620 300,655 314,620" fill="#7E22CE"/>
+  <rect x="266" y="420" width="68" height="96" rx="30" fill="#D99B78"/>
+  <ellipse cx="300" cy="315" rx="96" ry="118" fill="#E3A988"/>
+  <path d="M206 290 C210 205 260 185 310 188 C368 192 398 228 394 295 C372 252 340 242 300 242 C258 242 228 258 206 290 Z" fill="#18181B"/>
+  <path d="M210 330 C215 400 252 438 300 438 C348 438 385 400 390 330 C372 365 346 378 300 378 C254 378 228 365 210 330 Z" fill="#18181B"/>
+  <circle cx="268" cy="306" r="7" fill="#18181B"/>
+  <circle cx="332" cy="306" r="7" fill="#18181B"/>
+  <path d="M274 360 Q300 378 326 360" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <rect x="44" y="616" width="512" height="68" rx="18" fill="rgba(17,17,19,0.82)" stroke="rgba(192,132,252,0.4)"/>
+  <text x="300" y="646" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700">Asim Naseem</text>
+  <text x="300" y="668" text-anchor="middle" fill="#C084FC" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2">CEO &amp; FOUNDER • EVERSOLVEDS</text>
+</svg>
